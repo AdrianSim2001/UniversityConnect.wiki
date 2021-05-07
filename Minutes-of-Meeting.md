@@ -4,7 +4,7 @@ Date: 7 May 2021
 
 Location: Online
 
-Attendees: Adrian Sim, Kenny Tan, 
+Attendees: Adrian Sim, Kenny Tan, Lim Jung
 
 Start Time: 11.00 PM
 
