@@ -97,12 +97,22 @@ Due to the time constraint, the team will direct to proceed to the SDLC, Buildin
    The primary benefit of GitHub is its version control system, which allows for seamless collaboration without compromising the integrity of the 
    original project.
 1. Online Communication Tool (Microsoft Teams)
+   
    Primary Communication Platform between collaborators in a team. Our team uses Microsoft Team to negotiate with project owners regarding the project 
    features.
 1. Code Editor (Visual Studio Code)
+   
    It helps our programmers to edit and write source code and programs clearly by distinguishing elements.
 1. Servers-side Virtual Machine (XAMPP)
+   
    XAMPP server functions to store user’s data permanently and handle the processing of abundant data.
+
+## Communication Plans
+
+| Target Audience | Goals | Tools | Timetable |
+| --- | --- | --- | --- |
+| Project Developer Team | Update weekly progress and assign new task regarding what needs to be modified quickly. | Weekly scrum meetings and documents including MOM (Minutes of Meetings) | Weekly |
+| Project Owner | Show implemented features meet requirements consistently. Promote program progress. | Evaluation and Analysis | Weekly |
 
 
 
