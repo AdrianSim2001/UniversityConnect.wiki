@@ -16,3 +16,24 @@ This project targets to implement as a website platform. This is because website
 The project is essentially built and written in PHP, a server-side programming language. It could also interact with many different database languages including MySQL which is what we needed in our project. Moreover, our development team has gained experience of writing codes in PHP form previous study which makes us easier to build the project. There are other alternative programming languages to including Java, Python and C++.
 ### Why alternatives are not chosen?
 The alternative programming languages are not chosen due to the reason that they are not our expertise especially for C++. Furthermore, some of us do not have the compilers or tools to execute the codes of the languages. It also takes us more time to explore on how to query the MySQL database using these languages.  
+
+## Scope Requirements
+The 2-weeks project is called University Social System, it is a simple application which provides a simplified social platform to connect university students within the community. Users can know new friends through the project. Only authorized users can access the system. 
+
+Existing Features of the project:
+* Login Feature with Student ID (Exclude the Register)
+* Users' data stored in mysql database
+* Add new friends and unfriend
+* Rate Friends
+
+New / Extended Features to add:
+* Add posting feature (status, image)
+* Add about page feature for University Organization description (Add, delete)
+
+
+### Add New Friend [Use Case Diagram]
+![Add New Friends](https://github.com/AdrianSim2001/UniversityConnect/blob/main/wiki_images/UseCaseDiagram.png)
+
+### Posting Feature & About Page Feature [Business Process Diagram]
+![Business Process Diagram](https://github.com/AdrianSim2001/UniversityConnect/blob/main/wiki_images/BusinessProcessDiagram.png)
+
