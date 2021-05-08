@@ -23,7 +23,7 @@ Decisions
 * Complete Project Vision document
 * The team should follow good practice of coding style like good convention name, and proper block indentation. 
 * The team should use Camelcase styles naming convention.
-* Deadline of the project is 13/4/2021.
+* Deadline of the project is 28 May 2021.
 
 Actions
 =======
