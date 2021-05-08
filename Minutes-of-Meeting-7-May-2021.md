@@ -27,4 +27,9 @@ Decisions
 
 Actions
 =======
-* 
+* 9-May, **Everyone**, complete Product Vision Board
+* 9-May, **Everyone**, complete Project Vision document
+* 15-May, Adrian, implement add post status feature
+* 28-May, Adrian, implement add post image feature
+* 18-May, Kenny, implement add about page details feature
+* 28-May, Kenny, implement delete about page details feature
