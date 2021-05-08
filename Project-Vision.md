@@ -37,3 +37,73 @@ New / Extended Features to add:
 ### Posting Feature & About Page Feature [Business Process Diagram]
 ![Business Process Diagram](https://github.com/AdrianSim2001/UniversityConnect/blob/main/wiki_images/BusinessProcessDiagram.png)
 
+## Release Plan
+![Release Plan Gantt Chart](https://github.com/AdrianSim2001/UniversityConnect/blob/main/wiki_images/GanttChart.png)
+
+## Risks
+### Project Risk
+#### Time Limitation
+* Since the time given to build and develop the project is limited (2 weeks), the development team may not be able to produce the completed product before the deadline.
+* Mitigation Strategies – We should prioritize our work and tasks during the early phase of development process. Each scrum meeting should be conducted effectively to reduce the time being wasted.
+
+#### Resource Limitation (Testing)
+* The resources of the project given for testing and evaluating the product developed are limited. The development team do not have specific tools to conduct a usability testing for the product during the evaluation stage. Thus, the final product may contain faults and bugs which affects the product quality.
+* Contingency Plan – Conduct the usability test using tools that each of the developers have like computer, stopwatch, phone. Set up the test virtually through virtual meeting.
+
+#### Lack of Communication
+* The project may encounter the risks of insufficient communication among the development team member. The above scenarios are very dangerous and may eventually lead to the development of false project as customers’ requirements do not match with what the product offers.
+* Mitigation Strategies – Conduct scrum meeting twice for every sprint during the process of development to ensure that each developer produces the right feature in a right approach. 
+
+### Business Risk
+#### Building Incorrect Software Functions
+* The project may end up in implementing a wrong function which provides a different result to the user. The function built by the developers may return results which are unexpected by users’ need and therefore does not benefits the users.
+* Mitigation Strategies – Host meeting with customers consistently to ensure that each software functions meet their expectations and requirements. Unit Testing is also needed for correct output.
+
+#### Building Poor User Interface
+* UI Coder (User Interface) may also encounter the risk of designing a poor user interface which is not preferable by the user. The poor user interface could also add burden to user while using the product. It may lead to customer’s dissatisfaction. Poor user interface of the product could also contribute to the risk of task error. For instance, user may misinterpret the meaning of some icons and click on the wrong button which directly reflects his/her incorrect decision.
+* Mitigation Strategies – Search and look for University students to undergo user interface testing. Evaluates the user interface design based on students’ results and feedback. 
+
+#### Gold Plating
+* Extended features or enhancement added to the project may not satisfy stakeholders’ requirements. For instance, the new feature of editing profile may not require by the stakeholders.
+* During the middle of development process, the developers may add in extra features which are not defined in the scope. However, the extra features included in the project do not appear to be well received by the customers or users.
+
+***
+
+## Assumptions
+- Each developer should obey the good practice of coding style such as good convention name, and proper block indentation. The naming styles should follow coding naming convention like Camelcase naming, short, no special characters etc.
+- New Features to Add to the Project:
+  - Create an about page which provides information regarding the university education and general info of the university.
+  - Posting feature. Build and develop a posting feature which enables students to post questions in words or images to the discussion board.
+* Using MySQL database as our server for the project.
+* Scrum meeting has to be hosted at least once during each sprint. Scrum meeting is needed during the sprint to update on the progress of the project as well as discuss tasks for the next sprint.
+
+## Software Development Process
+In general, Software Development Life Cycle (SDLC) is a process used by an organisation to design, develop and test the software. The target of SDLC is to develop software with high quality and ensures that it meets or exceeds target audiences (students) requirements and can be completed within the time range.
+This first SDLC involved will be Planning and Requirement Analysis. By referring to the data of the feature requirements form the target audience (students), the fundamentals of project including the feasibility of the project is taken into consideration. Some features will be removed from the list if its feasibility has potential high risk.
+Due to the time constraint, the team will direct to proceed to the SDLC, Building or Developing the Product. In this stage, the actual development will begin by building the product. The coding work performs based on the requirement of the project. The team members will follow a standard coding convention and will be using GitHub to host the repository and having a version control.
+
+## Initial Technical Strategy
+1. HTML for elements structures
+1. CSS for styling 
+1. PHP for server-side scripting
+1. MySQL for Database
+
+## Team Makeup (resourcing plan)
+### Resources Needed for the Project
+1. General information regarding a university. The information can be background, history, events etc.
+1. GitHub Authorised License
+
+   GitHub helps our team developers to collaboratively work on code which provides different version of the project.
+   The primary benefit of GitHub is its version control system, which allows for seamless collaboration without compromising the integrity of the 
+   original project.
+1. Online Communication Tool (Microsoft Teams)
+   Primary Communication Platform between collaborators in a team. Our team uses Microsoft Team to negotiate with project owners regarding the project 
+   features.
+1. Code Editor (Visual Studio Code)
+   It helps our programmers to edit and write source code and programs clearly by distinguishing elements.
+1. Servers-side Virtual Machine (XAMPP)
+   XAMPP server functions to store user’s data permanently and handle the processing of abundant data.
+
+
+
+
