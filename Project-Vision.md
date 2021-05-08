@@ -32,13 +32,13 @@ New / Extended Features to add:
 
 
 ### Add New Friend [Use Case Diagram]
-![Add New Friends](https://github.com/AdrianSim2001/UniversityConnect/blob/main/wiki_images/UseCaseDiagram.png)
+[[/images/UseCaseDiagram.png]]
 
 ### Posting Feature & About Page Feature [Business Process Diagram]
-![Business Process Diagram](https://github.com/AdrianSim2001/UniversityConnect/blob/main/wiki_images/BusinessProcessDiagram.png)
+[[/images/BusinessProcessDiagram.png]]
 
 ## Release Plan
-![Release Plan Gantt Chart](https://github.com/AdrianSim2001/UniversityConnect/blob/main/wiki_images/GanttChart.png)
+[[/images/GanttChart.png]]
 
 ## Risks
 ### Project Risk
