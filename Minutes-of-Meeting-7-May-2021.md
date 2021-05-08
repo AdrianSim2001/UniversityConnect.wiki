@@ -18,7 +18,7 @@ Decisions
   - Rate Friends
 * New / Extended Features to add:
   - Add posting feature (status, image)
-  - Add about page feature for University Organization description (Add, delete)
+  - Add about page feature for University Organization description (add, delete)
 * Complete Product Vision Board
 * Complete Project Vision document
 * The team should follow good practice of coding style like good convention name, and proper block indentation. 
