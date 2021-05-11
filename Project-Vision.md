@@ -79,7 +79,9 @@ New / Extended Features to add:
 
 ## Software Development Process
 In general, Software Development Life Cycle (SDLC) is a process used by an organisation to design, develop and test the software. The target of SDLC is to develop software with high quality and ensures that it meets or exceeds target audiences (students) requirements and can be completed within the time range.
+
 This first SDLC involved will be Planning and Requirement Analysis. By referring to the data of the feature requirements form the target audience (students), the fundamentals of project including the feasibility of the project is taken into consideration. Some features will be removed from the list if its feasibility has potential high risk.
+
 Due to the time constraint, the team will direct to proceed to the SDLC, Building or Developing the Product. In this stage, the actual development will begin by building the product. The coding work performs based on the requirement of the project. The team members will follow a standard coding convention and will be using GitHub to host the repository and having a version control.
 
 ## Initial Technical Strategy
