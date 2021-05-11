@@ -1,4 +1,4 @@
-[[/images/Logo.png]]
+[[/images/companylogo.png]]
 
 Welcome to UniversityConnect wiki!
 
