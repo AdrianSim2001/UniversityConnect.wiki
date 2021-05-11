@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Introduction](https://github.com/AdrianSim2001/UniversityConnect/wiki/Introduction)
+* [Introduction](https://github.com/AdrianSim2001/UniversityConnect/wiki)
 * [Product Vision Board](https://github.com/AdrianSim2001/UniversityConnect/wiki/Product-Vision-Board)
 * [Project Vision](https://github.com/AdrianSim2001/UniversityConnect/wiki/Project-Vision)
 
